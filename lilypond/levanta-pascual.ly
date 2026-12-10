@@ -1,19 +1,26 @@
 \version "2.26.0"
 
 %% Source : édition Paco Mármol & Manolo Casaus (CPDL, 1999), PDF et
-%% MusicXML de la même édition. Les notes du MusicXML sont celles du PDF ; ses
-%% paroles n'en donnaient que deux lignes sur quatre, avec des traits d'union
-%% perdus : les quatre lignes sont relevées sur le PDF.
+%% MusicXML de la même édition. Les notes du MusicXML sont celles du PDF.
 %%
-%% Forme du villancico, telle que le PDF la note (reprise et D.C.) :
+%% Forme et texte : ceux du chef, qui chante A BB A BB A (estribillo,
+%% mudanza, vuelta, mudanza, vuelta) :
 %%
-%%   estribillo (mes. 1-15)        ligne 1
-%%   mudanza, deux fois (16-24)    lignes 1 puis 2
-%%   D.C., vuelta jusqu'au Fine    ligne 2
+%%   A (mes. 1-15)               ligne 1   Levanta, Pascual, levanta…
+%%   B, deux fois (16-24)        lignes 1 et 2
+%%   D.C. : A                    ligne 2   Vamos ver el gasajado…
+%%   B, deux fois                lignes 3 et 4
+%%   D.C. : A, jusqu'au Fine     ligne 3   Llevemos estos cabritos…
 %%
-%% puis la même chose pour la seconde strophe, sur les lignes 3 et 4. Le PDF
-%% n'écrit pas « Fine » : la vuelta s'arrête à la fin de l'estribillo, mesure
-%% 15, et c'est là qu'on le grave.
+%% L'édition s'arrêtait après la première vuelta et rangeait autrement les vers
+%% de la seconde strophe ; son orthographe était modernisée (zurrón, habrá). On
+%% suit le texte du chef, graphie comprise. Les vers qui changent de place
+%% reprennent la répartition qu'avait l'édition pour un vers de même coupe : la
+%% seconde vuelta celle de l'estribillo, la seconde mudanza celle des lignes 3
+%% et 4 de l'édition.
+%%
+%% Le PDF n'écrit pas « Fine » : la vuelta s'arrête à la fin de l'estribillo,
+%% mesure 15, et c'est là qu'on le grave.
 %%
 %% À la mesure 16, l'alto monte au-dessus du soprano (si-do contre sol-la)
 %% puis redescend d'une septième : c'est ce qu'écrivent le PDF et le MusicXML.
@@ -53,7 +60,7 @@ armure = {
 }
 
 soprano_music = {
-  \repeat segno 2 {
+  \repeat segno 3 {
   % 1
   e4.( fis8) g4 | a e2 | fis4.( g8 a4) | b( c4.) b8 |
   % 5
@@ -62,8 +69,8 @@ soprano_music = {
   e4 fis2 | e e4 | r g a | b e,2 |
   % 13
   a2 gis4 | a2. | a2 r4 |
-  \volta 2 \fine
-  \volta 1 \repeat volta 2 {
+  \volta 3 \fine
+  \volta 1,2 \repeat volta 2 {
   % 16
   g2 a4 |
   % 17
@@ -79,33 +86,36 @@ soprano_lyrics = \lyricmode {
   Le -- _ van -- ta, Pas -- cual, __ le -- van -- ta,
   a -- ba -- lle -- mos __ _ a Gra -- na -- da,
   que se sue -- na qu'es to -- ma -- da.
-  Le -- van -- ta tos -- te prí -- a -- do __
-  to -- ma tu pe -- rro~y zu -- rrón, __ _
+  \set stanza = "1."
+  Le -- van -- ta tos -- te pri -- a -- do, __
+  to -- ma tu pe -- rro~y çu -- rrón, __ _
 }
 
 soprano_lyrics_ii = \lyricmode {
-  va -- mos ver el ga -- sa -- _ ja -- do
-  d'a -- que -- lla __ ci -- u -- dad nom -- bra -- da
+  \set stanza = "2."
+  Va -- mos ver el ga -- sa -- _ ja -- do
+  de~a -- que -- lla __ ci -- u -- dad nom -- bra -- da,
   que se sue -- na qu'es to -- ma -- da.
-  tu za -- ma -- rra~y za -- ma -- rrón __ _
+  \set stanza = "2."
+  tu ça -- ma -- rra~y ça -- ma -- rrón, __ _
   tus al -- bo -- gues y ca -- ya -- do.
 }
 
 soprano_lyrics_iii = \lyricmode {
-  \set stanza = "2."
-  ¡O __ qué Re -- yes tan __ ben -- _ di -- tos!
-  Vá -- mo -- nos, __ vá -- _ mo -- nos yen -- do
-  que ya te voy per -- cre -- yen -- do.
-  Se -- gún o -- yó gran -- des gri -- tos __
-  lle -- ve -- mos es -- tos ca -- bri -- tos,
+  \set stanza = "3."
+  Lle -- _ ve -- mos es -- tos __ ca -- bri -- tos
+  por -- que~ha -- vrá ven -- _ ta cha -- pa -- da,
+  que se sue -- na qu'es to -- ma -- da.
+  \set stanza = "3."
+  ¡O qué re -- yes tan ben -- di -- tos! __
+  Vá -- mo -- nos, vá -- mo -- nos yen -- do,
 }
 
 soprano_lyrics_iv = \lyricmode {
-  Le -- _ van -- ta, Pas -- cual, __ le -- van -- ta,
-  a -- ba -- lle -- mos __ _ a Gra -- na -- da,
-  que se sue -- na qu'es to -- ma -- da.
-  por -- que~ha -- brá ven -- ta cha -- pa -- da __
-  que se sue -- na qu'es to -- ma -- da.
+  \*26 _
+  \set stanza = "4."
+  que ya te voy per -- cre -- yen -- do __
+  se -- gún o -- yo gran -- des gri -- tos.
 }
 
 soprano = \new Staff \with {instrumentName="Sopr."
@@ -120,7 +130,7 @@ soprano = \new Staff \with {instrumentName="Sopr."
 >>
 
 alto_music = {
-  \repeat segno 2 {
+  \repeat segno 3 {
   % 1
   R2. | a4.( b8) c4 | d2 d4 | d e2 |
   % 5
@@ -129,8 +139,8 @@ alto_music = {
   e2 dis4 | e2 e4 | r b c | d c2 |
   % 13
   a4 b2 | a2. | a2 r4 |
-  \volta 2 \fine
-  \volta 1 \repeat volta 2 {
+  \volta 3 \fine
+  \volta 1,2 \repeat volta 2 {
   % 16
   b2 c4 |
   % 17
@@ -146,33 +156,36 @@ alto_lyrics = \lyricmode {
   Le -- van -- ta, Pas -- cual, le -- van -- _ ta,
   a -- ba -- lle -- mos __ _ a Gra -- na -- da,
   que se sue -- na qu'es to -- ma -- da.
-  Le -- van -- ta tos -- te prí -- a -- do __
-  to -- ma tu pe -- rro~y zu -- rrón, __ _
+  \set stanza = "1."
+  Le -- van -- ta tos -- te pri -- a -- do, __
+  to -- ma tu pe -- rro~y çu -- rrón, __ _
 }
 
 alto_lyrics_ii = \lyricmode {
-  va -- mos ver el ga -- _ sa -- ja -- do,
-  d'a -- que -- lla __ ci -- u -- dad nom -- bra -- da
+  \set stanza = "2."
+  Va -- mos ver el ga -- _ sa -- ja -- do
+  de~a -- que -- lla __ ci -- u -- dad nom -- bra -- da,
   que se sue -- na qu'es to -- ma -- da.
-  tu za -- ma -- rra~y za -- ma -- rrón __ _
+  \set stanza = "2."
+  tu ça -- ma -- rra~y ça -- ma -- rrón, __ _
   tus al -- bo -- gues y ca -- ya -- do.
 }
 
 alto_lyrics_iii = \lyricmode {
-  \set stanza = "2."
-  ¡O __ qué Re -- yes tan ben -- di -- _ tos!
-  Vá -- mo -- nos, __ vá -- _ mo -- nos yen -- do
-  que ya te voy per -- cre -- yen -- do.
-  Se -- gún o -- yó gran -- des gri -- tos __
-  lle -- ve -- mos es -- tos ca -- bri -- tos,
+  \set stanza = "3."
+  Lle -- ve -- mos es -- tos ca -- bri -- _ tos
+  por -- que~ha -- vrá ven -- _ ta cha -- pa -- da,
+  que se sue -- na qu'es to -- ma -- da.
+  \set stanza = "3."
+  ¡O qué re -- yes tan ben -- di -- tos! __
+  Vá -- mo -- nos, vá -- mo -- nos yen -- do,
 }
 
 alto_lyrics_iv = \lyricmode {
-  Le -- van -- ta, Pas -- cual, le -- van -- _ ta,
-  a -- ba -- lle -- mos __ _ a Gra -- na -- da,
-  que se sue -- na qu'es to -- ma -- da.
-  por -- que~ha -- brá ven -- ta cha -- pa -- da __
-  que se sue -- na qu'es to -- ma -- da.
+  \*26 _
+  \set stanza = "4."
+  que ya te voy per -- cre -- yen -- do __
+  se -- gún o -- yo gran -- des gri -- tos.
 }
 
 alto = \new Staff \with {instrumentName="Alto"
@@ -187,7 +200,7 @@ alto = \new Staff \with {instrumentName="Alto"
 >>
 
 basse_music = {
-  \repeat segno 2 {
+  \repeat segno 3 {
   % 1
   R2.*2 | d4.( e8) fis4 | g c,2 |
   % 5
@@ -196,8 +209,8 @@ basse_music = {
   c4 b2 | e, e4 | r e a | g a2 |
   % 13
   f4 e2 | a,2. | a2 r4 |
-  \volta 2 \fine
-  \volta 1 \repeat volta 2 {
+  \volta 3 \fine
+  \volta 1,2 \repeat volta 2 {
   % 16
   e'2 a4 |
   % 17
@@ -210,36 +223,41 @@ basse_music = {
 
 basse_lyrics = \lyricmode {
   \set stanza = "1."
-  Le -- van -- ta, le -- van -- _ ta
+  Le -- van -- ta, le -- van -- _ ta,
   a -- ba -- lle -- mos __ _ a Gra -- na -- da,
   que se sue -- na qu'es to -- ma -- da.
-  Le -- van -- ta tos -- te prí -- a -- do __
-  to -- ma tu pe -- rro~y zu -- rrón, __ _
+  \set stanza = "1."
+  Le -- van -- ta tos -- te pri -- a -- do, __
+  to -- ma tu pe -- rro~y çu -- rrón, __ _
 }
 
 basse_lyrics_ii = \lyricmode {
-  va -- mos ga -- _ sa -- ja -- do
-  d'a -- que -- lla ci -- u -- dad nom -- bra -- da
+  \set stanza = "2."
+  Va -- mos ga -- _ sa -- ja -- do
+  de~a -- que -- lla ci -- u -- dad nom -- bra -- da,
   que se sue -- na qu'es to -- ma -- da.
-  tu za -- ma -- rra~y za -- ma -- rrón __ _
+  \set stanza = "2."
+  tu ça -- ma -- rra~y ça -- ma -- rrón, __ _
   tus al -- bo -- gues y ca -- ya -- do.
 }
 
+%% La basse entre plus tard et n'a pas la place du vers entier : elle
+%% double le premier mot, comme à l'estribillo (« Levanta, levanta »).
 basse_lyrics_iii = \lyricmode {
-  \set stanza = "2."
-  ¡O __ qué Re -- yes ben -- di -- tos!
-  Vá -- mo -- nos, vá -- _ mo -- nos yen -- do
-  que ya te voy per -- cre -- yen -- do.
-  Se -- gún o -- yó gran -- des gri -- tos __
-  lle -- ve -- mos es -- tos ca -- bri -- tos,
+  \set stanza = "3."
+  Lle -- ve -- mos, lle -- ve -- _ mos,
+  por -- que~ha -- vrá ven -- _ ta cha -- pa -- da,
+  que se sue -- na qu'es to -- ma -- da.
+  \set stanza = "3."
+  ¡O qué re -- yes tan ben -- di -- tos! __
+  Vá -- mo -- nos, vá -- mo -- nos yen -- do,
 }
 
 basse_lyrics_iv = \lyricmode {
-  Le -- van -- ta, le -- van -- _ ta
-  a -- ba -- lle -- mos __ _ a Gra -- na -- da,
-  que se sue -- na qu'es to -- ma -- da.
-  por -- que~ha -- brá ven -- ta cha -- pa -- da __
-  que se sue -- na qu'es to -- ma -- da.
+  \*24 _
+  \set stanza = "4."
+  que ya te voy per -- cre -- yen -- do __
+  se -- gún o -- yo gran -- des gri -- tos.
 }
 
 basse = \new Staff \with {instrumentName="Basse"
@@ -261,7 +279,7 @@ basse = \new Staff \with {instrumentName="Basse"
         \Staff
         \RemoveEmptyStaves
       }
-      %% « Fine » et « D.S. » au-dessus du système : en dessous, ils se
+      %% « Fine » et « D.C. » au-dessus du système : en dessous, ils se
       %% rangent après toutes les lignes de paroles de la basse et semblent
       %% appartenir au système suivant.
       \context {
