@@ -48,7 +48,7 @@ solo = \relative c'{
 d'8 8 8 c8 4 2\( 8\) r
 d e f e8 4 f2\( 8\) r
 d8 8 8 c8 4 2\( 8\) r
-bes8 8 a g8 4 c2\( 8\) r 
+bes8 8 a g8 4 a	2\( 8\) r 
 }
 
 sOne = \lyricmode {
@@ -93,7 +93,7 @@ sFive = \lyricmode {
 
 sSix = \lyricmode {
   \set stanza = "6."
-  To -- quen y bay -- len a -- y,
+  To -- quen y bai -- len a -- y,
   Por -- que te -- ne -- mos a -- y,
   Fue -- go~en la nie -- ve a -- y,
   Nie -- ve~en el fue -- go a -- y.
