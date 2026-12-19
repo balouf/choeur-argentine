@@ -58,9 +58,9 @@ soprano_music = {
 
   bes2. | g2. | r4 r4 g8 g8 | a8 a a4 b4 | a4 a4 \breathe g8 a8 | b2. |
 
-  r4 r4 d8 d8 | e4 e4 d8 d8 | c4 c4 b8 b8 | a2 a4 | r4 r4 d,8 d8 | d'4. d8 c8 c8 |
+  r4 r4 d8 d8 | e4 e4 d8 d8 | c4 c4 b8 b8 | a4. a4.~ | 4 r4 d,8 d8 | d'4 d8 c4 c8 |
 
-  b4. b8 a8 a8 | g2 r4 | R2. | r2 d'8^\mp b8 |
+  b4 b4 a8 a8 | g2 r4 | R2. | r2 d'8^\mp b8 |
   }
   \volta 4 { r2 d,8 d8 | \sectionLabel "Fin" d'2.~^\mp | d2. | b2. |
   b2 g8 g8 | bes2.~ | bes2. | g2. | e2.^\mp | fis2.\fermata | a2. | g2. | \duo { b2. \fermata} { g2. } \fine
@@ -88,7 +88,7 @@ soprano_lyrics = \lyricmode {
 
   Jan ga de __ ro jan ga de
   __ ro mi des -- ti -- no so -- bre~el ri --  o~es de -- ri -- var
-  des -- de~el fon -- do -- del o -- bra -- je ma -- de -- re -- ro con el a -- nhe -- lo del
+  des -- de~el fon -- do -- del o -- bra -- je ma -- de -- re -- ro __ con el a -- nhe -- lo del
   a -- gua que se va
 
   Ri -- o~a
@@ -102,7 +102,7 @@ soprano_lyrics_ii = \lyricmode {
   _ _ _ _ _ _ _ _
   _ _
   ba -- jo __ ri -- o~a -- ba -- jo __ ri o~a
-  ba -- jo __ a flor de~a -- gua va san -- gran -- do mi can -- ción es el
+  ba -- jo __ a flor de~a -- gua voi san -- gran -- do mi can -- ción es el
   sue -- ño de la vi -- da~y el tra -- ba -- jo que me vuel -- ve ca -- ma -- lo -- te~el co ra
   zón
 }
@@ -140,9 +140,9 @@ alto_music = {
 
   g2. | d2. | r4 r4 g8 g8 | e8 e8 e4 e4 | es4 es4 \breathe es8 es8 | d2. |
 
-  r4 r4 d8 d8 | e4 e4 f8 e8 | gis4 f4 e8 d8 | c4 c4( d4 | e2) d8 d8 | fis4. g8 fis8 e8 |
+  r4 r4 f8 f8 | e4 e4 f8 e8 | gis4 f4 e8 d8 | c4 c4( d4 | e4) r d8 d8 | fis4 g8 fis4 e8 |
 
-  d4. e8 d8 c8 | b2 r4 | R2. | r2 b8^\mp c8 |
+  d4 e4 d8 c8 | b2 r4 | R2. | r2 b8^\mp c8 |
   }
   \volta 4 {
   r2 d8 d8 | g2.~ | g2. | g2. |
@@ -176,7 +176,7 @@ alto_lyrics_ii = \lyricmode {
   _ _ _ _ _ _ _ _
   _ _
   ba -- jo __ ri -- o~a -- ba -- jo __ ri -- o~a
-  ba -- jo __ a flor de~a -- gua va san -- gran -- do mi can -- ción es el
+  ba -- jo __ a flor de~a -- gua voi san -- gran -- do mi can -- ción es el
   sue -- ño de la vi -- da y~el tra -- ba -- jo que me vuel -- ve ca -- ma -- lo -- te~el co ra
   zón
 }
@@ -215,9 +215,9 @@ tenor_music = {
 
   c4 c8 g8 c4 | d,4 g8 d8 g4 | b4 b4 b4 | a4 a4 a4 | g4 g8 d8 g4( |
 
-  e2) r4 | b'4 b4 b8 c8 | d4 c4 b8 d8 | c4 a4( b4 | c4 b4 a4) | fis4. fis8 fis8 g8 |
+  e2) r4 | b'4 b4 b8 c8 | d4 c4 b8 d8 | c4 a4( b4 | c4 b4 a4) | fis4 fis8 fis4 g8 |
 
-  a4. g8 fis8 a8 | g4 b8 c8 b4( | g4) b8 c8 b4(\fermata | g2) r4 |
+  a4 g4 fis8 a8 | g4 b8 c8 b4( | g4) b8 c8 b4(\fermata | g2) r4 |
   }
   \volta 4 {
   d'2. | R2. | R2. | R2. |
