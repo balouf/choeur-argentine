@@ -54,9 +54,9 @@ soprano_music = {
   \alternative {
   \volta 1, 3 {  r2\fermata d'8^\mp b8 | }
   \volta 2 {
-  r2 d,8 d8 | \sectionLabel "B" d'2.~ | d2. | b2. | r4 r4 g8^\mp g8 | bes2.~ |
+  r2 d,8 d8 | \sectionLabel "B" d'2.~ | d2. | b2. | r4 r4 g8^\mp g8 |
 
-  bes2. | g2. | r4 r4 g8 g8 | a4 a4 a8 a8 | a4. b8 a8 g8 | b2. |
+  bes2. | g2. | r4 r4 g8 g8 | a8 a a4 b4 | a4 a4 \breathe g8 a8 | b2. |
 
   r4 r4 d8 d8 | e4 e4 d8 d8 | c4 c4 b8 b8 | a2 a4 | r4 r4 d,8 d8 | d'4. d8 c8 c8 |
 
@@ -136,9 +136,9 @@ alto_music = {
   \alternative {
   \volta 1,3 { r2\fermata b8^\mp c8 | }
   \volta 2 {
-  r2 d8 d8 | g2.~ | g2. | g2. | r4 r4 es8^\mp es8 | g2.~ |
+  r2 d8 d8 | g2.~ | g2. | g2. | r4 r4 es8^\mp es8 | 
 
-  g2. | d2. | r4 r4 g8 g8 | e4 e4 e8 e8 | es4. es8 es8 es8 | d2. |
+  g2. | d2. | r4 r4 g8 g8 | e8 e8 e4 e4 | es4 es4 \breathe es8 es8 | d2. |
 
   r4 r4 d8 d8 | e4 e4 f8 e8 | gis4 f4 e8 d8 | c4 c4( d4 | e2) d8 d8 | fis4. g8 fis8 e8 |
 
@@ -213,7 +213,7 @@ tenor_music = {
   \volta 2 {
   d2.--\repeatTie | r4 d8 b8 d4~ | d4 d8 b8 d4~ | d4 e8 b8 e4~ | e4 e8 b8 es4( | c4) c8 g8 c4~ |
 
-  c4 c8 g8 c4 | d,4 g8 d8 g4 | d4 g8 d8 g4 | b4 b4 b4 | a4 a4 a4 | g4 g8 d8 g4( |
+  c4 c8 g8 c4 | d,4 g8 d8 g4 | b4 b4 b4 | a4 a4 a4 | g4 g8 d8 g4( |
 
   e2) r4 | b'4 b4 b8 c8 | d4 c4 b8 d8 | c4 a4( b4 | c4 b4 a4) | fis4. fis8 fis8 g8 |
 
@@ -240,7 +240,7 @@ tenor_lyrics = \lyricmode {
   Pe -- so de la som -- bra de -- rrum -- ba -- da bus -- can -- do ba -- ja --
   ra ba -- ja -- rá __ ba -- ja -- rá __ 
   Ah Pa -- ra -- na Pa -- ra -- na Pa ra na Pa ra -- na Pa -- ra -- na
-  Pa ra na pam Pa -- ra -- na pam Pa -- ra -- na mi des -- ti -- no~es de -- ri -- var Pa -- ra -- na
+  Pa ra na pam Pa -- ra -- na mi des -- ti -- no~es de -- ri -- var Pa -- ra -- na
   __ fon -- do -- del o -- bra -- je ma -- de -- re -- ro __ a -- nhe -- lo del
   a -- gua que se va que se va que se va __
   Ah! na Pa -- ra -- na Pa -- ra -- na!
@@ -288,7 +288,7 @@ g,2. | g2~4\fermata |
   \volta 2 {
   d2.-- | r4 b'8 g8 b4~ | b4 b8 g8 b4~ | b4 b8 g8 b4~ | b4 b8 g8 es4~ | es4 es8 c8 es4~ |
 
-  es4 es8 c8 c4 | g4 d'8 b8 d4 | g,4 d'8 b8 d4 | e4 e4 e4 | es4 es4 es4 | d4 d8 b8 d4( |
+  es4 es8 c8 c4 | g4 d'8 b8 d4 | c4 c4 c4 | c4 c4 c4 | g4 d'8 b8 d4( |
 
   g,2.) | b4 e4 f4 | e4 e4 d4 | c4 c4 d4 | e4( fis4 g4) | fis2 e4 |
 
@@ -312,7 +312,7 @@ basse_lyrics = \lyricmode {
   pe -- so de la som -- bra de -- rrum -- ba -- da bus can -- do ba -- ja --
   rá ba -- ja -- rá __ ba -- ja -- rá __ 
   Ah Pa -- ra -- na Pa -- ra -- na Pa ra na Pa ra -- na Pa -- ra -- na
-  Pa -- ra -- na pam Pa -- ra -- na pam Pa -- ra -- na mi des -- ti -- no~es de -- ri -- var Pa -- ra -- na
+  Pa -- ra -- na  pam Pa -- ra -- na mi des -- ti -- no~es de -- ri -- var Pa -- ra -- na
   __ fon -- do -- del o -- bra -- je ma -- de -- re -- ro __ a -- nhe
   lo que se va que se va que se va __
   Ah! Ah! Pa -- ra -- na Pa -- ra -- na!
