@@ -46,7 +46,7 @@ armure = {
 
 accords = \chords {
   %% p1 sys1-2 — introduction des basses seules
-  d2:m s s s s4 c d2:m s4 c d2:m s4 c d2:m s s
+  d2:m s s s s4 c d2:m s4 c d2:m s4 c d2:m s
   %% p1 sys3-4 — repère A, « instr. tacet » puis « instr. toca »
   s2*7 s4
   f g c d:m a:m d2:m s2*2
@@ -60,7 +60,7 @@ accords = \chords {
     f2 s s g s f \*5 s g s a:7/g s s s
     \alternative {
       %% 1re et 2e fois : la reprise « cantaré » de la p4, puis retour au segno
-      { \repeat volta 2 {s d:m s c s d:m g/d d:m s s} }
+      { \repeat volta 2 {s d:m s c s d:m g/d d:m} }
       %% 3e fois : la coda de la p5
       { s \repeat volta 2 {d:m s c s d:m g/d d:m \alternative {{s}{d:m}}} }
     }
@@ -74,7 +74,7 @@ accords = \chords {
 
 soprano_music = \relative c' {
   %% p1 sys1-2 — les basses seules
-  R2*12
+  R2*11
   %% p1 sys3 — repère A : le soprano se tait
   %% « cresc. poco a poco », « instr. tacet »
   \mark \markup { \box "A" }
@@ -98,7 +98,7 @@ soprano_music = \relative c' {
   \alternative {
     % 1re et 2e fois
     { \repeat volta 2 {
-      d4-- e-- f2~2 \breathe e2~4. c8 d2~2~4 r r2*2} }
+      d4-- e-- f2~2 \breathe e2~4. c8 d2~2~4 r} }
     % 3e fois
     { \break d4-- e--
       \repeat volta 2 {f2~2\breathe e2~4. c8 d2~2~2\laissezVibrer
@@ -147,7 +147,7 @@ soprano_lyrics_ii = \lyricmode {
 
 alto_music = \relative c' {
   %% p1 sys1-2 — les basses seules
-  R2*12
+  R2*11
   r8^\pp^\< a16 b c8 16 b | c8 8~4 |
   r8^\p^\< c16 d e8 16 d | e8 8~4 |
   r8^\mf^\< c16 d e8 16 d | e8 8~4 |
@@ -165,7 +165,7 @@ alto_music = \relative c' {
   r8 d16 e f8 16 g16 f8 8 \breathe g g a2^\ff 2~2~4 r
   \alternative {
     % 1re et 2e fois
-    { \repeat volta 2 {r2 a4-- 4-- 4 f8 8 g2 \breathe 4 4 f4 8 8 g2( f4) r r2*2} }
+    { \repeat volta 2 {r2 a4-- 4-- 4 f8 8 g2 \breathe 4 4 f4 8 8 g2( f4) r} }
     % 3e fois
     { r2 \repeat volta 2 {r4 a8 8 4 8 8 g4 8 8 4 8 8 f4 8 8 g4 8 8 f2\laissezVibrer
       \alternative {{r2}{2\repeatTie\fermata}}} }
@@ -205,7 +205,7 @@ alto_lyrics_ii = \lyricmode {
 
 tenor_music = \relative c' {
   %% p1 sys1-2 — les basses seules
-  R2*12
+  R2*11
   r8^\pp^\< f16 g a8 16 g | a8 8~4 |
   r8^\p^\< a16 b c8 16 b | c8 8~4 |
   r8^\mf^\< a16 bes c8 16 bes | c8 8~4 |
@@ -221,7 +221,7 @@ tenor_music = \relative c' {
   r8 b16 c d8 16 e | d8 8 \breathe 8 8 e2^\ff 2~2~4 r
   \alternative {
     % 1re et 2e fois
-    { \repeat volta 2 {r2 d8-- 8-- 4--~2 r4 e8 d c4 8 e d4 8 c b2( a4) r r2*2} }
+    { \repeat volta 2 {r2 d8-- 8-- 4--~2 r4 e8 d c4 8 e d4 8 c b2( a4) r} }
     % 3e fois
     { r2 \repeat volta 2 {r4 d8 8 2 r4 c8 8 2 r4 d8 c b4 8 8 a4\breathe 8 8
       \alternative {{4 r}{2\fermata}}} }
@@ -262,7 +262,7 @@ basse_music = \relative c {
   %% « Cuando tenga la tierra, sembraré las palabras
   %%   que mi padre Martín Fierro puso al viento »
    r8 d16 e f8 16 e f8 8~4 r8 d16 e f f8 e16 f8 8~4 |
-   r4 g8. e16 f8 8~4 r4 e8. c16 d8 8~4 r c8. e16 d8 8~4 R2*2|
+   r4 g8. e16 f8 8~4 r4 e8. c16 d8 8~4 r c8. e16 d8 8~4 R2|
    \break
    % A
   d4->^\mf 4 | r8^\pp^\< 16 16 8 16 16 | 8\p^\< 8~4 | r8 16 16 8 16 16 |
@@ -280,7 +280,7 @@ basse_music = \relative c {
   % reprises / coda
   \alternative {
     % 1re et 2e fois
-    { \repeat volta 2 {r2 r4 f8-- e-- d2\breathe c c d~2~4 r r2*2} }
+    { \repeat volta 2 {r2 r4 f8-- e-- d2\breathe c c d~2~4 r} }
     % 3e fois
     { r2 \repeat volta 2 { r4 8 8 2 r4 e8 8 2 r4 d8 8 4 8 8 4\breathe 8 8
                            \alternative {{4 r}{2\fermata}} } }
@@ -389,7 +389,7 @@ accompagnement = \new Staff \with {
 
 percussion_music = {
   %% l'ostinato, répété jusqu'au repère A
-  \%12 {a8 16 16 8 16 16 |}
+  \%11 {a8 16 16 8 16 16 |}
 }
 
 percussion = \new RhythmicStaff \with {instrumentName="Base rítmica"
